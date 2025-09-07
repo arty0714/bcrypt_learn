@@ -1,7 +1,7 @@
 
 # Learning bcrypt
 
-In this project there is two scrypts. One is to simply hash a password with bcrypt and second one is to hash it with additional pepper key.
+In this project there is two scripts. One is to simply hash a password with bcrypt and second one is to hash it with additional pepper key.
 
 ## Installation
 
